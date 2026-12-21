@@ -1,0 +1,13 @@
+{
+    "default": {
+        "ApiRoot_m": "https://portal.playville.io/",
+        "ConfigRoot_m": "https://portal.playville.io/ClientConfig/playville/v2/"
+    },
+    "build": {
+        "ChannelType": "playville",
+        "ChannelNo": "CrazyGames",
+        "ClientLabel": "default",
+        "LoginType": 0,
+        "ShowReportLog": 0
+    }
+}
